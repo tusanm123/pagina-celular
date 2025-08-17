@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos para Celular</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <a href="#inicio">Accesorios Móviles</a>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="section">
+            <div class="container">
+                <h1>Bienvenido a Nuestra Tienda de Accesorios para Celular</h1>
+                <p>Descubre una gran variedad de audífonos, bocinas y cargadores portátiles de alta calidad. Tenemos todo lo que necesitas para tu dispositivo móvil.</p>
+                <a href="#galeria" class="cta-button">Ver Productos</a>
+            </div>
+        </section>
+        <hr>
+
+        <section id="galeria" class="section">
+            <div class="container">
+                <h2>Nuestros Productos 🎧</h2>
+                <div class="gallery">
+                    <div class="product-item">
+                        <img src="SAVE_20250718_102913.jpg" alt="Audífonos Samsung ANC Type-C">
+                        <h3>Audífonos Samsung ANC</h3>
+                    </div>
+                    <div class="product-item">
+                        <img src="IMG_20250521_161542.jpg" alt="Audífonos Inalámbricos 1HORA">
+                        <h3>Audífonos Inalámbricos</h3>
+                    </div>
+                    <div class="product-item">
+                        <img src="36402427-1.jpg" alt="Bocina Inalámbrica 1HORA">
+                        <h3>Bocina Inalámbrica</h3>
+                    </div>
+                    <div class="product-item">
+                        <img src="41UmWQaidGL (1).jpg" alt="Batería Portátil 1HORA">
+                        <h3>Batería Portátil</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section id="contacto" class="section">
+            <div class="container">
+                <h2>Contáctanos por WhatsApp 📲</h2>
+                <p>Haz clic en el botón para enviarnos un mensaje directo y obtener más información.</p>
+                <a href="https://wa.me/numerodetelefono" target="_blank" class="whatsapp-button">
+                    <i class="fab fa-whatsapp"></i> Enviar Mensaje
+                </a>
+                <p>Por favor, reemplaza "numerodetelefono" en el enlace con tu número de teléfono de WhatsApp, incluyendo el código de país (ej. +521234567890).</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+
+            menuToggle.addEventListener('click', function() {
+                navLinks.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
